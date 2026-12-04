@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Fadhilah Muhammad Firdaus, mahasiswa Sistem Informasi Universitas Ahmad Dahlan.">
+  <title>Fadhilah Muhammad Firdaus, Mahasiswa Sistem Informasi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#1b2a4a',
+            pen: '#2f55d4',
+            margin: '#d8453b',
+            marker: '#fff0a3',
+            rule: '#dfe5ee'
+          },
+          fontFamily: {
+            head: ['"Bricolage Grotesque"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            body: ['"Instrument Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fcfcfd;
+      background-image:
+        linear-gradient(#e9eef6 1px, transparent 1px),
+        linear-gradient(90deg, #e9eef6 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    :focus-visible { outline: 3px solid #2f55d4; outline-offset: 3px; }
+    .tag { background: #fff0a3; }
+  </style>
+</head>
+<body class="font-body text-ink antialiased">
+  <div class="mx-auto max-w-6xl md:grid md:grid-cols-[17rem_1fr]">
+
+    <!-- Kolom kiri: identitas dan navigasi -->
+    <aside class="px-6 pb-8 pt-10 md:sticky md:top-0 md:h-screen md:overflow-y-auto md:py-14 md:pr-8">
+      <img src="./assets/Salinan IMG_6074(2).jpg" alt="Foto Fadhilah Muhammad Firdaus" class="h-42 w-42 rounded-full object-cover" loading="eager" decoding="async">
+      <h1 class="mt-6 font-head text-3xl font-bold leading-tight">Fadhilah Muhammad Firdaus</h1>
+      <div class="mt-2 text-sm leading-6 text-ink/75">
+        <p>Mahasiswa Sistem Informasi, Universitas Ahmad Dahlan.</p>
+        <p>NIM 2500016064.</p>
+      </div>
+
+      <nav class="mt-8 text-sm font-medium" aria-label="Navigasi utama">
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 md:flex-col md:gap-y-3">
+          <li><a href="#tentang" class="underline decoration-ink/25 underline-offset-4 hover:decoration-pen hover:text-pen">Tentang saya</a></li>
+          <li><a href="#belajar" class="underline decoration-ink/25 underline-offset-4 hover:decoration-pen hover:text-pen">Yang saya pelajari</a></li>
+          <li><a href="#karya" class="underline decoration-ink/25 underline-offset-4 hover:decoration-pen hover:text-pen">Tugas dan karya</a></li>
+          <li><a href="#kontak" class="underline decoration-ink/25 underline-offset-4 hover:decoration-pen hover:text-pen">Kontak</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Kolom kanan: isi, dengan garis margin seperti buku tulis -->
+    <main class="border-margin px-6 pb-20 md:border-l-2 md:px-12 md:py-14">
+
+      <section id="tentang" class="max-w-2xl scroll-mt-10">
+        <h2 class="font-head text-2xl font-bold">Tentang saya</h2>
+        <div class="mt-4 space-y-4 leading-7">
+          <p>Halo! Saya Fadhilah, biasa dipanggil Fadli. Saat ini saya merupakan mahasiswa semester 3 Program Studi Sistem Informasi di Universitas Ahmad Dahlan, Yogyakarta.</p>
+          <p>Saya tertarik dengan bagaimana teknologi bisa digunakan untuk menyelesaikan masalah dan membuat sesuatu menjadi lebih mudah. Selama kuliah, saya mulai mempelajari berbagai hal seperti pengembangan web, perancangan database menggunakan MySQL, pemodelan proses bisnis, hingga pengolahan data menggunakan Python.</p>
+          <p>Saya juga memiliki ketertarikan di bidang desain, khususnya UI/UX. Bagi saya, membuat sebuah aplikasi bukan hanya tentang bagaimana aplikasi tersebut berjalan, tetapi juga bagaimana orang lain bisa menggunakannya dengan nyaman.</p>
+          <p>Di luar perkuliahan, saya senang mencoba hal baru dan mengembangkan ide. Salah satunya melalui usaha kuliner kecil yang saya rintis bersama teman. Dari pengalaman tersebut, saya belajar banyak tentang kreativitas, kerja sama, dan bagaimana sebuah ide bisa dikembangkan menjadi sesuatu yang nyata.</p>
+          <p>Website ini menjadi tempat saya mengumpulkan berbagai proses belajar, proyek, dan karya yang saya kerjakan selama perjalanan di dunia Sistem Informasi.</p>
+        </div>
+      </section>
+
+      <section id="belajar" class="mt-16 max-w-2xl scroll-mt-10">
+        <h2 class="font-head text-2xl font-bold">Yang saya pelajari</h2>
+        <dl class="mt-4 divide-y divide-rule border-y border-rule">
+          <div class="py-4 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4">
+            <dt class="font-semibold">Basis data</dt>
+            <dd class="mt-1 leading-7 sm:mt-0">Mempelajari pengelolaan database menggunakan MySQL, mulai dari pembuatan view, pengaturan hak akses pengguna (GRANT dan PRIVILEGES), remote database, hingga replikasi database dengan metode master-slave.</dd>
+          </div>
+          <div class="py-4 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4">
+            <dt class="font-semibold">Proses bisnis</dt>
+            <dd class="mt-1 leading-7 sm:mt-0">Mempelajari cara memetakan dan menganalisis alur kerja menggunakan notasi BPMN melalui Bizagi, termasuk memahami tahapan proses dan peluang penyederhanaannya.</dd>
+          </div>
+          <div class="py-4 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4">
+            <dt class="font-semibold">Analisis data</dt>
+            <dd class="mt-1 leading-7 sm:mt-0">Menggunakan Python untuk mengolah dan menyajikan data, meliputi visualisasi, transformasi data, serta perhitungan ukuran pemusatan data dalam praktikum Statistika dan Probabilitas.</dd>
+          </div>
+          <div class="py-4 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4">
+            <dt class="font-semibold">Dokumen kebutuhan</dt>
+            <dd class="mt-1 leading-7 sm:mt-0">Mempelajari penyusunan dan peninjauan Business Requirements Document (BRD) untuk mendefinisikan kebutuhan bisnis, ruang lingkup, dan kebutuhan sebuah sistem.</dd>
+          </div>
+          <div class="py-4 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4">
+            <dt class="font-semibold">Web dasar</dt>
+            <dd class="mt-1 leading-7 sm:mt-0">Mengenal dasar pengembangan website menggunakan HTML, CSS, dan Tailwind CSS. Saya juga menerapkan materi tersebut dalam pembuatan halaman portfolio ini.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="karya" class="mt-16 max-w-3xl scroll-mt-10">
+        <h2 class="font-head text-2xl font-bold">Tugas dan karya</h2>
+        <p class="mt-3 max-w-xl leading-7 text-ink/75">Beberapa pekerjaan kuliah yang paling banyak mengajari saya, dari yang terbaru.</p>
+
+        <ul class="mt-6 divide-y divide-rule border-y border-rule">
+          <li class="py-6">
+            <h3 class="font-head text-lg font-bold">Praktikum Sistem Basis Data</h3>
+            <p class="mt-2 max-w-xl leading-7">Rangkaian modul MySQL dari view, grant dan privileges, sampai remote database. Modul terakhir saya kerjakan berpasangan: saya menyiapkan replikasi master slave dengan Laragon dan teman saya Muhammad Ahsan menjalankan sisi slave.</p>
+            <p class="mt-3 text-sm"><span class="tag px-1.5 py-0.5">MySQL</span> <span class="tag ml-1 px-1.5 py-0.5">Laragon</span></p>
+            <a href="./assets/B_2500016064_Fadhilah Muhammad Firdaus_P6.pdf" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-pen hover:underline">Lihat karya <span aria-hidden="true" class="text-xs">↗</span></a>
+          </li>
+          <li class="py-6">
+            <h3 class="font-head text-lg font-bold">BRD Sistem Manajemen Aset dan Clearance Karyawan</h3>
+            <p class="mt-2 max-w-xl leading-7">Tugas Engineering Studio bersama tim BoundTech. Dokumen ini menjelaskan kebutuhan bisnis sistem untuk mencatat aset perusahaan dan mengurus clearance saat karyawan keluar.</p>
+            <p class="mt-3 text-sm"><span class="tag px-1.5 py-0.5">Kerja tim</span> <span class="tag ml-1 px-1.5 py-0.5">Analisis kebutuhan</span></p>
+            <a href="https://docs.google.com/document/d/1ufQYs8ocqDxKxNICHD_1TMe8CO6QobEqgTVcp0oKJF4/edit?tab=t.0" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-pen hover:underline">Lihat karya <span aria-hidden="true" class="text-xs">↗</span></a>
+          </li>
+          <li class="py-6">
+            <h3 class="font-head text-lg font-bold">Pemodelan proses bisnis</h3>
+            <p class="mt-2 max-w-xl leading-7">Praktikum Analisis Proses Bisnis: memetakan alur kerja ke dalam diagram BPMN di Bizagi dan membaca di mana prosesnya bisa dibuat lebih singkat.</p>
+            <p class="mt-3 text-sm"><span class="tag px-1.5 py-0.5">BPMN</span> <span class="tag ml-1 px-1.5 py-0.5">Bizagi</span></p>
+            <a href="https://www.bizagi.com/en/platform/modeler" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-pen hover:underline">Lihat karya <span aria-hidden="true" class="text-xs">↗</span></a>
+          </li>
+          <li class="py-6">
+            <h3 class="font-head text-lg font-bold">Praktikum Statistika dan Probabilitas</h3>
+            <p class="mt-2 max-w-xl leading-7">Dari penyajian data dan visualisasi, transformasi data, sampai pengukuran pemusatan data, semuanya dikerjakan dengan Python dan dilaporkan dalam laporan praktikum.</p>
+            <p class="mt-3 text-sm"><span class="tag px-1.5 py-0.5">Python</span> <span class="tag ml-1 px-1.5 py-0.5">Visualisasi data</span></p>
+            <a href="https://drive.google.com/drive/folders/1GsgkrSZ6w-zRIFItt9V3P5GJi4r_R2lG?usp=sharing" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-pen hover:underline">Lihat karya <span aria-hidden="true" class="text-xs">↗</span></a>
+          </li>
+          <li class="py-6">
+            <h3 class="font-head text-lg font-bold">Cilok Bigbang</h3>
+            <p class="mt-2 max-w-xl leading-7">Rencana usaha kuliner mahasiswa. Saya ikut mengerjakan riset pasar, mencari tahu perizinan yang dibutuhkan, dan menghitung biaya serta rencana pemasarannya.</p>
+            <p class="mt-3 text-sm"><span class="tag px-1.5 py-0.5">Riset pasar</span> <span class="tag ml-1 px-1.5 py-0.5">Rencana usaha</span></p>
+            <a href="./assets/CILOK - KWU.pdf" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-pen hover:underline">Lihat karya <span aria-hidden="true" class="text-xs">↗</span></a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="kontak" class="mt-16 max-w-2xl scroll-mt-10">
+        <h2 class="font-head text-2xl font-bold">Kontak</h2>
+        <p class="mt-3 leading-7">Kalau mau berdiskusi soal tugas, kerja kelompok, atau sekadar bertukar catatan kuliah, hubungi saya lewat salah satu ini.</p>
+        <ul class="mt-4 space-y-2 leading-7">
+          <li>Email: <a href="mailto:2500016064@webmail.uad.ac.id" class="font-medium text-pen underline underline-offset-4">2500016064@webmail.uad.ac.id</a></li>
+          <li>GitHub: <a href="https://github.com/2500016064-fadil" class="font-medium text-pen underline underline-offset-4">github.com/2500016064-fadil</a></li>
+          <li>WhatsApp: <a href="https://wa.me/6285876344512" class="font-medium text-pen underline underline-offset-4">0858-7634-4512</a></li>
+          <li>Kampus: Universitas Ahmad Dahlan, Yogyakarta</li>
+        </ul>
+        <div class="mt-4">
+          <iframe
+            src="https://maps.google.com/maps?q=Universitas%20Ahmad%20Dahlan%2C%20Yogyakarta&output=embed"
+            title="Peta Universitas Ahmad Dahlan, Yogyakarta"
+            class="h-72 w-full rounded-lg border border-rule"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Universitas%20Ahmad%20Dahlan%2C%20Yogyakarta"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-2 inline-block font-medium text-pen underline underline-offset-4">
+            Buka peta di Google Maps ↗
+          </a>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
