@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Fadhilah Muhammad Firdaus, mahasiswa Sistem Informasi Universitas Ahmad Dahlan.">
+  <title>Fadhilah Muhammad Firdaus, Mahasiswa Sistem Informasi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#1b2a4a',
+            pen: '#2f55d4',
+            margin: '#d8453b',
+            marker: '#fff0a3',
+            rule: '#dfe5ee'
+          },
+          fontFamily: {
+            head: ['"Bricolage Grotesque"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            body: ['"Instrument Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fcfcfd;
+      background-image:
+        linear-gradient(#e9eef6 1px, transparent 1px),
+        linear-gradient(90deg, #e9eef6 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    :focus-visible { outline: 3px solid #2f55d4; outline-offset: 3px; }
+  </style>
+</head>
+<body class="font-body text-ink antialiased">
+  <header class="sticky top-0 z-50 border-b border-rule bg-white">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4" aria-label="Navigasi utama">
+      <a href="#home" class="font-head text-lg font-bold hover:text-pen">Fadhilah M. Firdaus</a>
+      <ul class="hidden items-center gap-6 text-sm font-medium md:flex">
+        <li><a href="#home" class="hover:text-pen focus:ring-2 focus:ring-pen">Home</a></li>
+        <li><a href="#tentang" class="hover:text-pen">Tentang</a></li>
+        <li><a href="#proyek" class="hover:text-pen">Proyek</a></li>
+        <li><a href="#kontak" class="hover:text-pen">Kontak</a></li>
+      </ul>
+      <button id="menu-toggle" type="button" class="flex h-10 w-10 items-center justify-center border border-ink/30 hover:bg-rule focus:outline-none focus:ring-2 focus:ring-pen active:scale-95 md:hidden" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <ul id="mobile-menu" class="hidden border-t border-rule bg-white px-5 py-2 text-sm font-medium md:hidden">
+      <li><a href="#home" class="block py-3 hover:text-pen">Home</a></li>
+      <li><a href="#tentang" class="block py-3 hover:text-pen">Tentang</a></li>
+      <li><a href="#proyek" class="block py-3 hover:text-pen">Proyek</a></li>
+      <li><a href="#kontak" class="block py-3 hover:text-pen">Kontak</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <!-- Hero: identitas dan tautan utama -->
+    <section id="home" class="scroll-mt-20 bg-gradient-to-br from-ink to-[#0c1428] text-white">
+      <div class="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-16 sm:flex-row sm:items-center md:py-24">
+        <img src="./assets/Salinan IMG_6074(2).jpg" alt="Foto Fadhilah Muhammad Firdaus" class="h-40 w-40 shrink-0 rounded-full border-2 border-white/50 object-cover" loading="eager" decoding="async">
+        <div class="border-l-4 border-margin pl-6">
+          <p class="text-sm font-semibold uppercase tracking-widest text-white/70">Mahasiswa Sistem Informasi · Universitas Ahmad Dahlan</p>
+          <h1 class="mt-2 font-head text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Fadhilah Muhammad Firdaus</h1>
+          <p class="mt-3 text-lg text-white/80">NIM 2500016064 | Basis Data dan Analisis Data</p>
+          <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+            <a href="#proyek" class="bg-marker px-6 py-3 text-center text-sm font-semibold text-ink hover:bg-white focus:ring-2 focus:ring-white active:scale-95">Lihat Proyek</a>
+            <a href="#kontak" class="border border-white/50 px-6 py-3 text-center text-sm font-semibold hover:bg-white/10 focus:ring-2 focus:ring-white active:scale-95">Hubungi Saya</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang dan keahlian -->
+    <section id="tentang" class="scroll-mt-20 py-16 md:py-20">
+      <div class="mx-auto grid max-w-6xl gap-12 px-5 md:grid-cols-2 md:gap-16">
+        <div>
+          <h2 class="font-head text-3xl font-bold">Tentang saya</h2>
+          <div class="mt-5 space-y-4 leading-7">
+            <p>Halo! Saya Fadhilah, biasa dipanggil Fadli. Saat ini saya merupakan mahasiswa semester 3 Program Studi Sistem Informasi di Universitas Ahmad Dahlan, Yogyakarta.</p>
+            <p>Saya tertarik dengan bagaimana teknologi bisa digunakan untuk menyelesaikan masalah dan membuat sesuatu menjadi lebih mudah. Selama kuliah, saya mulai mempelajari berbagai hal seperti pengembangan web, perancangan database menggunakan MySQL, pemodelan proses bisnis, hingga pengolahan data menggunakan Python.</p>
+            <p>Saya juga memiliki ketertarikan di bidang desain, khususnya UI/UX. Bagi saya, membuat sebuah aplikasi bukan hanya tentang bagaimana aplikasi tersebut berjalan, tetapi juga bagaimana orang lain bisa menggunakannya dengan nyaman.</p>
+            <p>Di luar perkuliahan, saya senang mencoba hal baru dan mengembangkan ide, salah satunya melalui usaha kuliner kecil yang saya rintis bersama teman. Website ini menjadi tempat saya mengumpulkan proses belajar, proyek, dan karya selama perjalanan di dunia Sistem Informasi.</p>
+          </div>
+        </div>
+        <div id="belajar" class="scroll-mt-20">
+          <h2 class="font-head text-3xl font-bold">Yang saya pelajari</h2>
+          <p class="mt-5 leading-7 text-ink/75">Beberapa bidang dan alat yang saya gunakan selama praktikum dan tugas kuliah.</p>
+          <ul class="mt-5 flex flex-wrap gap-3 text-sm font-semibold">
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">HTML</li>
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">CSS</li>
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">Tailwind CSS</li>
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">MySQL</li>
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">Python</li>
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">BPMN dan Bizagi</li>
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">Laragon</li>
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">Git dan GitHub</li>
+            <li class="border border-ink/30 bg-marker px-3 py-1.5">Analisis kebutuhan</li>
+          </ul>
+          <dl class="mt-8 divide-y divide-rule border-y border-rule">
+            <div class="py-4 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4">
+              <dt class="font-semibold">Basis data</dt>
+              <dd class="mt-1 leading-7 sm:mt-0">MySQL, pembuatan view, pengaturan hak akses, remote database, dan replikasi master-slave.</dd>
+            </div>
+            <div class="py-4 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4">
+              <dt class="font-semibold">Proses bisnis</dt>
+              <dd class="mt-1 leading-7 sm:mt-0">Pemetaan alur kerja menggunakan notasi BPMN melalui Bizagi dan analisis peluang penyederhanaan proses.</dd>
+            </div>
+            <div class="py-4 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4">
+              <dt class="font-semibold">Analisis data</dt>
+              <dd class="mt-1 leading-7 sm:mt-0">Pengolahan dan penyajian data dengan Python, termasuk visualisasi dan transformasi data.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek dan tugas kuliah -->
+    <section id="proyek" class="scroll-mt-20 border-t border-rule bg-white/80 py-16 md:py-20">
+      <div id="karya" class="mx-auto max-w-6xl scroll-mt-20 px-5">
+        <h2 class="font-head text-3xl font-bold">Tugas dan karya</h2>
+        <p class="mt-3 max-w-xl leading-7 text-ink/75">Beberapa pekerjaan kuliah yang paling banyak mengajari saya.</p>
+        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <article class="flex flex-col border border-ink/25 bg-white">
+            <div role="./assets/data.jpg" aria-label="Placeholder proyek Basis Data" class="flex h-36 items-center justify-center bg-rule font-head text-2xl font-bold text-ink/60">Basis Data</div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-head text-lg font-bold">Praktikum Sistem Basis Data</h3>
+              <p class="mt-2 text-sm leading-6">Rangkaian modul MySQL dari view, grant dan privileges, sampai remote database. Modul terakhir saya kerjakan berpasangan dengan replikasi master-slave menggunakan Laragon.</p>
+              <a href="./assets/B_2500016064_Fadhilah Muhammad Firdaus_P6.pdf" target="_blank" rel="noopener noreferrer" class="mt-5 self-start border border-ink px-4 py-2 text-sm font-semibold hover:bg-ink hover:text-white focus:ring-2 focus:ring-pen active:scale-95">Lihat Detail</a>
+            </div>
+          </article>
+          <article class="flex flex-col border border-ink/25 bg-white">
+            <div role="img" aria-label="Placeholder proyek BRD" class="flex h-36 items-center justify-center bg-rule font-head text-2xl font-bold text-ink/60">BRD</div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-head text-lg font-bold">BRD Sistem Manajemen Aset dan Clearance Karyawan</h3>
+              <p class="mt-2 text-sm leading-6">Tugas Engineering Studio bersama tim BoundTech untuk mendefinisikan kebutuhan bisnis sistem pencatatan aset dan clearance karyawan.</p>
+              <a href="https://docs.google.com/document/d/1ufQYs8ocqDxKxNICHD_1TMe8CO6QobEqgTVcp0oKJF4/edit?tab=t.0" target="_blank" rel="noopener noreferrer" class="mt-5 self-start border border-ink px-4 py-2 text-sm font-semibold hover:bg-ink hover:text-white focus:ring-2 focus:ring-pen active:scale-95">Lihat Detail</a>
+            </div>
+          </article>
+          <article class="flex flex-col border border-ink/25 bg-white">
+            <div role="img" aria-label="Placeholder proyek BPMN" class="flex h-36 items-center justify-center bg-rule font-head text-2xl font-bold text-ink/60">BPMN</div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-head text-lg font-bold">Pemodelan Proses Bisnis</h3>
+              <p class="mt-2 text-sm leading-6">Memetakan alur kerja ke dalam diagram BPMN di Bizagi dan mengidentifikasi peluang untuk membuat proses lebih singkat.</p>
+              <a href="https://www.bizagi.com/en/platform/modeler" target="_blank" rel="noopener noreferrer" class="mt-5 self-start border border-ink px-4 py-2 text-sm font-semibold hover:bg-ink hover:text-white focus:ring-2 focus:ring-pen active:scale-95">Lihat Detail</a>
+            </div>
+          </article>
+          <article class="flex flex-col border border-ink/25 bg-white">
+            <div role="img" aria-label="Placeholder proyek Statistika" class="flex h-36 items-center justify-center bg-rule font-head text-2xl font-bold text-ink/60">Statistika</div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-head text-lg font-bold">Praktikum Statistika dan Probabilitas</h3>
+              <p class="mt-2 text-sm leading-6">Visualisasi dan transformasi data hingga pengukuran pemusatan data, dikerjakan dengan Python dalam laporan praktikum.</p>
+              <a href="https://drive.google.com/drive/folders/1GsgkrSZ6w-zRIFItt9V3P5GJi4r_R2lG?usp=sharing" target="_blank" rel="noopener noreferrer" class="mt-5 self-start border border-ink px-4 py-2 text-sm font-semibold hover:bg-ink hover:text-white focus:ring-2 focus:ring-pen active:scale-95">Lihat Detail</a>
+            </div>
+          </article>
+          <article class="flex flex-col border border-ink/25 bg-white">
+            <div role="img" aria-label="Placeholder proyek Tata Kelola TI" class="flex h-36 items-center justify-center bg-rule font-head text-2xl font-bold text-ink/60">Tata Kelola TI</div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-head text-lg font-bold">Observasi UMKM dengan COBIT 2019</h3>
+              <p class="mt-2 text-sm leading-6">Tugas kelompok Tata Kelola TI untuk mengamati UMKM kuliner dan menyusun goal cascade berdasarkan COBIT 2019.</p>
+              <a href="https://docs.google.com/document/d/1WiFd_9E9qf4zZd6q4ebcCoJU7QcIn4PLxp3rXpciTQk/edit?usp=sharing" class="mt-5 self-start border border-ink px-4 py-2 text-sm font-semibold hover:bg-ink hover:text-white focus:ring-2 focus:ring-pen active:scale-95">Lihat Detail</a>
+            </div>
+          </article>
+          <article class="flex flex-col border border-ink/25 bg-white">
+            <div role="img" aria-label="Placeholder proyek Wirausaha" class="flex h-36 items-center justify-center bg-rule font-head text-2xl font-bold text-ink/60">Wirausaha</div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-head text-lg font-bold">Cilok Bigbang</h3>
+              <p class="mt-2 text-sm leading-6">Rencana usaha kuliner mahasiswa yang mencakup riset pasar, perizinan, perhitungan biaya, dan rencana pemasaran.</p>
+              <a href="./assets/CILOK - KWU.pdf" target="_blank" rel="noopener noreferrer" class="mt-5 self-start border border-ink px-4 py-2 text-sm font-semibold hover:bg-ink hover:text-white focus:ring-2 focus:ring-pen active:scale-95">Lihat Detail</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: kontak, navigasi, media sosial, dan peta -->
+  <footer id="kontak" class="scroll-mt-20 bg-ink text-white">
+    <div class="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-3">
+      <div>
+        <h2 class="font-head text-lg font-bold">Info kontak</h2>
+        <ul class="mt-4 space-y-2 text-sm leading-6 text-white/80">
+          <li>Email: <a href="mailto:2500016064@webmail.uad.ac.id" class="underline underline-offset-4 hover:text-marker">2500016064@webmail.uad.ac.id</a></li>
+          <li>Kampus: Universitas Ahmad Dahlan, Yogyakarta</li>
+          <li>NIM: 2500016064</li>
+          <li>GitHub: <a href="https://github.com/2500016064-fadil" class="underline underline-offset-4 hover:text-marker">github.com/2500016064-fadil</a></li>
+          <li>WhatsApp: <a href="https://wa.me/6285876344512" class="underline underline-offset-4 hover:text-marker">0858-7634-4512</a></li>
+        </ul>
+        <h3 class="mt-6 font-head font-bold">Lokasi kampus</h3>
+        <iframe
+          src="https://maps.google.com/maps?q=Universitas%20Ahmad%20Dahlan%2C%20Yogyakarta&output=embed"
+          title="Peta Universitas Ahmad Dahlan, Yogyakarta"
+          class="mt-3 h-40 w-full border border-white/30"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <a href="https://www.google.com/maps/search/?api=1&query=Universitas%20Ahmad%20Dahlan%2C%20Yogyakarta" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm underline underline-offset-4 hover:text-marker">Buka peta di Google Maps ↗</a>
+      </div>
+      <div>
+        <h2 class="font-head text-lg font-bold">Navigasi</h2>
+        <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/80">
+          <li><a href="#home" class="hover:text-marker">Home</a></li>
+          <li><a href="#tentang" class="hover:text-marker">Tentang</a></li>
+          <li><a href="#karya" class="hover:text-marker">Proyek</a></li>
+          <li><a href="#kontak" class="hover:text-marker">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="font-head text-lg font-bold">Media sosial</h2>
+        <ul class="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
+          <li><a href="https://github.com/2500016064-fadil" class="inline-block border border-white/40 px-3 py-1.5 hover:bg-white hover:text-ink focus:ring-2 focus:ring-white active:scale-95">GitHub</a></li>
+          <li><a href="https://wa.me/6285876344512" class="inline-block border border-white/40 px-3 py-1.5 hover:bg-white hover:text-ink focus:ring-2 focus:ring-white active:scale-95">WhatsApp</a></li>
+          <li><a href="https://www.linkedin.com/" class="inline-block border border-white/40 px-3 py-1.5 hover:bg-white hover:text-ink focus:ring-2 focus:ring-white active:scale-95">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/15 px-5 py-5 text-center text-xs text-white/60">Fadhilah Muhammad Firdaus. Dibuat dengan HTML dan Tailwind CSS.</div>
+  </footer>
+
+  <!-- Script: toggle dan auto-close menu mobile -->
+  <script>
+    // Sinkronkan status aksesibilitas dan visibilitas menu.
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      toggle.setAttribute('aria-label', open ? 'Buka menu navigasi' : 'Tutup menu navigasi');
+      menu.classList.toggle('hidden');
+    });
+    menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+      menu.classList.add('hidden');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Buka menu navigasi');
+    }));
+  </script>
+</body>
+</html>
